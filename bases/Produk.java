@@ -1,4 +1,4 @@
-package base;
+package bases;
 
 public class Produk {
     private String nama;
@@ -29,12 +29,20 @@ public class Produk {
         public void setStok(int stok) {
             this.stok = stok;
         }
+
+
+    public void kurangiStok(int jumlah) {
+        if (jumlah > stok) {
+            System.out.println("melebihi stok yang tersedia");
+        } else {
+            this.stok -= jumlah;
+        }
     }
-//     public void tampilkanInfo() {
-//         System.out.println("Nama Produk: " + nama);
-//         System.out.println("Harga: " + harga);
-//         System.out.println("Stok: " + stok);
-//         System.out.println("---------------------------");
+    public void tampilkanInfo() {
+        System.out.println("Nama Produk: " + nama);
+        System.out.println("Harga: " + harga);
+        System.out.println("Stok: " + stok);
+        System.out.println("---------------------------");
         
-//     }
-// }
+    }
+}

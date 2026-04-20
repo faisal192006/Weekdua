@@ -1,15 +1,11 @@
-import base.Produk;
-
+import bases.Produk;
+import bases.Elektronik;
+import bases.Makanan;
 public class Main {
     public static void main(String[] args) {
-        Produk p = new Produk("Indomie Goreng", 5000, 100);
+        Elektronik e = new Elektronik("mesin cuci", 15000000, 10);
 
-        System.out.println(p.getHarga());
-        System.out.println(p.getNama());
-        p.setHarga(10000);
-        p.setStok(150);
-        System.out.println(p.getHarga());
-        System.out.println(p.getNama());
-        System.out.println(p.getStok());
+        e.setGaransi("12");
+        e.tampilkanData();
     }
 }
