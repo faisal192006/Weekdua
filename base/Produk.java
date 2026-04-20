@@ -2,24 +2,39 @@ package base;
 
 public class Produk {
     private String nama;
-    String kategori;
-    protected double harga;
-    public int stok;
+    private double harga;
+    private int stok;
 
     // constructor
-    public Produk(String nama, double harga, int stok, String kategori) {
+    public Produk(String nama, double harga, int stok) {
         this.nama = nama;
         this.harga = harga;
         this.stok = stok;
-        this.kategori = kategori;
+    
     }
+ public double getHarga() {
+            return harga;
+        }
 
-    public void tampilkanInfo() {
-        System.out.println("Nama Produk: " + nama);
-        System.out.println("Harga: " + harga);
-        System.out.println("Stok: " + stok);
-        System.out.println("Kategori: " + kategori);
-        System.out.println("---------------------------");
-        
+        public String getNama() {
+            return nama;
+        }
+
+        public int getStok() {
+            return stok;
+        }
+        public void setHarga(double harga) {
+            this.harga = harga;
+        }
+        public void setStok(int stok) {
+            this.stok = stok;
+        }
     }
-}
+//     public void tampilkanInfo() {
+//         System.out.println("Nama Produk: " + nama);
+//         System.out.println("Harga: " + harga);
+//         System.out.println("Stok: " + stok);
+//         System.out.println("---------------------------");
+        
+//     }
+// }
