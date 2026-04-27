@@ -12,7 +12,8 @@ public class Produk {
         this.stok = stok;
     
     }
- public double getHarga() {
+
+    public double getHarga() {
             return harga;
         }
 
@@ -23,21 +24,16 @@ public class Produk {
         public int getStok() {
             return stok;
         }
+
         public void setHarga(double harga) {
             this.harga = harga;
         }
+        
         public void setStok(int stok) {
             this.stok = stok;
         }
 
 
-    public void kurangiStok(int jumlah) {
-        if (jumlah > stok) {
-            System.out.println("melebihi stok yang tersedia");
-        } else {
-            this.stok -= jumlah;
-        }
-    }
     public void tampilkanInfo() {
         System.out.println("Nama Produk: " + nama);
         System.out.println("Harga: " + harga);
